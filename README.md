@@ -1,5 +1,9 @@
 # KOVA — AI Treasury Interactive Webflow Kit
 
+- **Live Demo (GitHub Pages):** https://rahm2668-cpu.github.io/kova-webflow-kit/
+- **Hosted Drop-in JS Kit:** https://rahm2668-cpu.github.io/kova-webflow-kit/kit/kova-kit.iife.js
+- **GitHub Repository:** https://github.com/rahm2668-cpu/kova-webflow-kit
+
 Dual-layer portfolio flagship and sellable digital product designed to demonstrate **every requirement** of a modern *Creative Developer, Webflow* role while remaining **100% free to build and host**:
 
 1. **Native Webflow Layer (Free Starter Plan):** 2 static pages (`/` + `/style-guide`), 1 CMS Template (`/customers/[slug]`), 3 linked CMS Collections (`20/50` items), Client-First classes, Variables, and 6 Reusable Components.

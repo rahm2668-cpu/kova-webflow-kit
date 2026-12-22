@@ -190,7 +190,7 @@ Drop-in snippet for Webflow Site Settings → Footer Code (paid plans only):
     debug: false
   };
 </script>
-<script defer src="https://cdn.jsdelivr.net/gh/YOUR_USER/kova-webflow-kit@v1.0.0/dist-kit/kova-kit.iife.js"></script>
+<script defer src="https://rahm2668-cpu.github.io/kova-webflow-kit/kit/kova-kit.iife.js"></script>
 ```
 
 ---
