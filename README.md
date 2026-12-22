@@ -22,6 +22,7 @@ npm run check:seo    # Validate metadata, single <h1>, and JSON-LD across all pa
 npm run check:cms    # Validate Webflow CMS CSV seed files (20/50 items + slug refs)
 npm run build        # Build code-split companion app into dist/
 npm run build:kit    # Build standalone Webflow IIFE bundle into dist-kit/
+npm run package:product # Package buyer-ready release ZIP into release/
 npm run preview      # Preview production dist/ on http://localhost:4173
 ```
 
@@ -59,8 +60,11 @@ src/
 scripts/
   validate-seo.mjs                # Automated meta, heading, and JSON-LD checker
   validate-cms-csv.mjs            # Validates Webflow CSV seed counts & slug integrity
+  package-product.mjs             # Builds clean buyer ZIP into release/
 tests/                            # Vitest unit tests
 docs/
+  START-HERE.md                   # Buyer onboarding guide (included at ZIP root)
+  job-application-kit.md          # Tailored cover note, JD proof table & interview Q&A
   cms/                            # Ready-to-import Webflow CMS CSVs (20/50 items)
   templates/                      # GTM container JSON + Airtable Leads CSV schema
   webflow-assets/                 # Standalone brand SVGs for Webflow Assets panel

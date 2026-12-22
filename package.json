@@ -11,7 +11,8 @@
     "preview": "vite preview --port 4173",
     "test": "vitest run",
     "check:seo": "node scripts/validate-seo.mjs",
-    "check:cms": "node scripts/validate-cms-csv.mjs"
+    "check:cms": "node scripts/validate-cms-csv.mjs",
+    "package:product": "node scripts/package-product.mjs"
   },
   "dependencies": {
     "@rive-app/canvas": "^2.24.0",

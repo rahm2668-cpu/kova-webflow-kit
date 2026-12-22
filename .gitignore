@@ -1,6 +1,7 @@
 node_modules/
 dist/
 dist-kit/
+release/
 coverage/
 .env
 .env.local
