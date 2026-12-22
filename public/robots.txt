@@ -1,0 +1,5 @@
+# Replace kova-treasury.example with your live Cloudflare Pages or Vercel domain after deploy
+User-agent: *
+Allow: /
+
+Sitemap: https://kova-treasury.example/sitemap.xml

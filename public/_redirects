@@ -1,0 +1,3 @@
+# Cloudflare Pages clean route rewrites (mirror Webflow URL structure)
+/style-guide /style-guide.html 200
+/customers/* /customer-story.html 200

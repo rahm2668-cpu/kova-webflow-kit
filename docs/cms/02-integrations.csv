@@ -1,0 +1,13 @@
+Name,Slug,Monogram,Short Description,Category,Featured
+NetSuite,netsuite,NS,"Two-way subsidiary, department, and class sync every 15 minutes.",erp,true
+Xero,xero,XR,"Automated bank feeds, tax codes, and bill payment reconciliation.",erp,true
+QuickBooks Online,quickbooks-online,QB,"Direct GL mapping for receipts, card transactions, and yield interest.",erp,false
+Sage Intacct,sage-intacct,SI,"Multi-entity journal posting with audit-ready attachment links.",erp,false
+J.P. Morgan Access,jp-morgan-access,JP,"Real-time balance reporting and same-day wire sweep initiation.",banking,true
+Mercury,mercury,MC,"Connect operating checking balances and route surplus cash automatically.",banking,true
+Wise Business,wise-business,WB,"Compare mid-market spreads and settle supplier invoices in 40+ currencies.",banking,true
+Stripe Treasury,stripe-treasury,ST,"Forecast incoming subscription payouts before they hit checking.",banking,false
+Slack Approvals,slack-approvals,SL,"Approve card limit raises and capture receipts directly inside threads.",spend,true
+Okta SSO,okta-sso,OK,"SCIM provisioning that freezes departed employee cards automatically.",spend,false
+HubSpot CRM,hubspot-crm,HS,"Push qualified demo requests and ROI tiers straight into deal pipelines.",ops,false
+Make & Webhooks,make-webhooks,MK,"Trigger custom Airtable logs, Slack alerts, and approval routing.",ops,true

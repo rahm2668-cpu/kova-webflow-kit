@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Style Guide &amp; Variables — KOVA Webflow Design System</title>
+    <meta
+      name="description"
+      content="Visual specification of KOVA Webflow Variables, Client-First spacing tokens, typography scale, and reusable components."
+    />
+    <link rel="canonical" href="https://kova-treasury.example/style-guide" />
+    <meta property="og:title" content="Style Guide &amp; Variables — KOVA Webflow Design System" />
+    <meta property="og:description" content="Client-First design tokens and component inventory for KOVA." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "KOVA Style Guide",
+        "description": "Design tokens, typography scale, and reusable component showcase matching Webflow Variables."
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="page-wrapper">
+      <header class="nav_component">
+        <div class="padding-global">
+          <div class="container-large">
+            <div class="nav_inner">
+              <a class="nav_brand" href="index.html">
+                <svg class="nav_logo-mark" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <rect width="28" height="28" rx="6" fill="#0f172a" />
+                  <path d="M8 7v14M19 7l-8 7 8 7" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>KOVA</span>
+              </a>
+              <nav class="nav_menu" aria-label="Primary navigation">
+                <a class="nav_link" href="index.html">Home</a>
+                <a class="nav_link" href="style-guide.html" aria-current="page">Style Guide</a>
+                <a class="nav_link" href="customer-story.html">Customer Story</a>
+              </nav>
+              <div class="nav_actions">
+                <a class="button is-small" href="index.html#demo-form">Book review</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-wrapper">
+        <section class="padding-section-large">
+          <div class="padding-global">
+            <div class="container-large">
+              <div class="section_header">
+                <h1 class="heading-style-h1">KOVA Style Guide</h1>
+                <p class="text-lead">
+                  Mirrors Static Page #2 in the Webflow Free Starter build. Every swatch, type scale, and button state maps 1:1 to Webflow Variables and Reusable Components.
+                </p>
+              </div>
+
+              <h2 class="heading-style-h2" style="margin-bottom: 1.25rem;">Color Variables</h2>
+              <div class="swatch_grid" style="margin-bottom: 3.5rem;">
+                <div class="swatch_card">
+                  <div class="swatch_color" style="background: #f7f8f7; border-bottom: 1px solid #e2e6e9;"></div>
+                  <div class="swatch_meta"><strong>--color-canvas</strong><span class="is-tabular">#f7f8f7</span></div>
+                </div>
+                <div class="swatch_card">
+                  <div class="swatch_color" style="background: #0f172a;"></div>
+                  <div class="swatch_meta"><strong>--color-ink</strong><span class="is-tabular">#0f172a</span></div>
+                </div>
+                <div class="swatch_card">
+                  <div class="swatch_color" style="background: #1b4dff;"></div>
+                  <div class="swatch_meta"><strong>--color-primary</strong><span class="is-tabular">#1b4dff</span></div>
+                </div>
+                <div class="swatch_card">
+                  <div class="swatch_color" style="background: #0e7c66;"></div>
+                  <div class="swatch_meta"><strong>--color-yield</strong><span class="is-tabular">#0e7c66</span></div>
+                </div>
+                <div class="swatch_card">
+                  <div class="swatch_color" style="background: #0f1419;"></div>
+                  <div class="swatch_meta"><strong>--color-stage-dark</strong><span class="is-tabular">#0f1419</span></div>
+                </div>
+                <div class="swatch_card">
+                  <div class="swatch_color" style="background: #475569;"></div>
+                  <div class="swatch_meta"><strong>--color-ink-secondary</strong><span class="is-tabular">#475569</span></div>
+                </div>
+                <div class="swatch_card">
+                  <div class="swatch_color" style="background: #e2e6e9;"></div>
+                  <div class="swatch_meta"><strong>--color-border</strong><span class="is-tabular">#e2e6e9</span></div>
+                </div>
+                <div class="swatch_card">
+                  <div class="swatch_color" style="background: #b42318;"></div>
+                  <div class="swatch_meta"><strong>--color-danger</strong><span class="is-tabular">#b42318</span></div>
+                </div>
+              </div>
+
+              <h2 class="heading-style-h2" style="margin-bottom: 1.25rem;">Typography Scale</h2>
+              <div class="form_card" style="display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 3.5rem;">
+                <div><span class="heading-style-h1" style="font-size: 2.5rem;">H1 — Plus Jakarta Sans 700</span></div>
+                <div><span class="heading-style-h2">H2 — Automated Treasury Infrastructure</span></div>
+                <div><span class="heading-style-h3">H3 — Card Governance &amp; Policy Controls</span></div>
+                <p class="text-lead">Body Large — Clear, accessible institutional copy kept under 65ch for effortless scanning.</p>
+                <p class="is-tabular" style="margin: 0; color: var(--color-yield); font-size: 1.25rem;">JetBrains Mono Tabular — $129,500.00 (+4.85% APY)</p>
+              </div>
+
+              <h2 class="heading-style-h2" style="margin-bottom: 1.25rem;">Button Components</h2>
+              <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+                <a class="button" href="index.html#demo-form">Primary Action</a>
+                <a class="button is-secondary" href="index.html">Secondary Action</a>
+                <a class="button is-dark" href="customer-story.html">Dark Institutional</a>
+                <a class="button is-small" href="index.html#calculator">Compact Button</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer_component">
+        <div class="padding-global">
+          <div class="container-large">
+            <div class="footer_inner">
+              <span>KOVA Style Guide</span>
+              <a class="nav_link" href="index.html">Back to Home</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
