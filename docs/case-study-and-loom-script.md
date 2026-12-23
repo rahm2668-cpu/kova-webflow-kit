@@ -8,7 +8,7 @@
 **Links to attach:**
 - Figma Design System: https://www.figma.com/design/dt4wt12e7cQRnY74RTV2DJ
 - Webflow Read-Only Link: `[PASTE_WEBFLOW_READ_ONLY_LINK]`
-- Live Webflow Staging (`*.webflow.io`): `[PASTE_WEBFLOW_STAGING_URL]`
+- Live Webflow Staging (`*.webflow.io`): https://kova-treasury.webflow.io/
 - Live Interactive Companion App (GitHub Pages): https://rahm2668-cpu.github.io/kova-webflow-kit/
 - GitHub Repository (Modular JS Kit): https://github.com/rahm2668-cpu/kova-webflow-kit
 - 3-Minute Loom Walkthrough: `[PASTE_LOOM_URL]`
