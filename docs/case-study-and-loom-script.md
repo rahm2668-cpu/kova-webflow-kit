@@ -11,7 +11,7 @@
 - Live Webflow Staging (`*.webflow.io`): https://kova-treasury.webflow.io/
 - Live Interactive Companion App (GitHub Pages): https://rahm2668-cpu.github.io/kova-webflow-kit/
 - GitHub Repository (Modular JS Kit): https://github.com/rahm2668-cpu/kova-webflow-kit
-- 3-Minute Loom Walkthrough: `[PASTE_LOOM_URL]`
+- Loom Walkthrough: https://www.loom.com/share/ae9cd5f5a7b544e8995a7c40e8348dd2
 
 ### Architectural Decisions Worth Highlighting
 1. **Strict Separation of Concerns:** Native Webflow Designer owns structure, Client-First classes, Variables, Components, and 3 linked CMS Collections. Custom JS attaches strictly through `data-kova-*` hooks—zero hard-coded layout embeds.

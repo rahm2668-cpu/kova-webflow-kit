@@ -1,6 +1,6 @@
 # Job Application Kit — Creative Developer, Webflow
 
-> **STOP BEFORE SENDING:** Fill in `[PASTE_WEBFLOW_READ_ONLY_LINK]`, `[PASTE_WEBFLOW_STAGING_URL]`, and `[PASTE_LOOM_URL]` first. Do **not** submit this application without a working Webflow Read-Only Link—for a *Creative Developer, Webflow* role, hiring managers inspect the Designer structure first.
+> **READY TO SEND:** Every portfolio link below—Webflow Staging, Webflow Read-Only Link, Live Companion App, GitHub Repo + CI, Figma Design System, and Loom Walkthrough—is verified live. Replace `[Hiring Manager / Team Name]` before hitting Send.
 
 ---
 
@@ -18,7 +18,7 @@ I'm applying for the **Creative Developer, Webflow** role. Rather than sending a
 - **Live A/B Variant B (`?kova_variant=variant`):** https://rahm2668-cpu.github.io/kova-webflow-kit/?kova_variant=variant
 - **Modular JS Kit & CI Repo (GitHub Actions, Vitest, SEO/CMS Validators):** https://github.com/rahm2668-cpu/kova-webflow-kit
 - **Figma 3-Page Design System:** https://www.figma.com/design/dt4wt12e7cQRnY74RTV2DJ
-- **3-Minute Loom Walkthrough:** `[PASTE_LOOM_URL]`
+- **Loom Walkthrough:** https://www.loom.com/share/ae9cd5f5a7b544e8995a7c40e8348dd2
 
 A few deliberate engineering choices worth noting:
 1. **Clean separation between Webflow and JS:** Webflow owns Client-First classes, Variables, Components, and linked CMS relationships (`Integration Categories` → `Integrations` ← `Customer Stories` multi-reference). Custom logic attaches strictly via `data-kova-*` hooks using one hosted bundle (`kova-kit.iife.js`), keeping editors unblocked.
