@@ -12,7 +12,7 @@ Hi [Hiring Manager / Team Name],
 
 I'm applying for the **Creative Developer, Webflow** role. Rather than sending a static portfolio list, I built **KOVA** — a dual-layer B2B fintech launch system engineered specifically around the workflow in your job description:
 
-- **Webflow Read-Only Link (Client-First, Variables, 3 Linked CMS Collections):** `[PASTE_WEBFLOW_READ_ONLY_LINK]`
+- **Webflow Read-Only Link (Client-First, Variables, 3 Linked CMS Collections):** https://preview.webflow.com/preview/kova-treasury?utm_medium=preview_link&utm_source=dashboard&utm_content=kova-treasury&preview=f6b8902daa73f50e88d795123a0827f5&workflow=preview
 - **Webflow Staging (`*.webflow.io`):** https://kova-treasury.webflow.io/
 - **Live Interactive Companion App (Three.js, GSAP, ROI Calc, A/B Test):** https://rahm2668-cpu.github.io/kova-webflow-kit/
 - **Live A/B Variant B (`?kova_variant=variant`):** https://rahm2668-cpu.github.io/kova-webflow-kit/?kova_variant=variant

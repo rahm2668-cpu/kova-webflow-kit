@@ -7,7 +7,7 @@
 **Project:** KOVA — AI Corporate Treasury Launch System (Dual-Layer Webflow + Interactive Kit)  
 **Links to attach:**
 - Figma Design System: https://www.figma.com/design/dt4wt12e7cQRnY74RTV2DJ
-- Webflow Read-Only Link: `[PASTE_WEBFLOW_READ_ONLY_LINK]`
+- Webflow Read-Only Link: https://preview.webflow.com/preview/kova-treasury?utm_medium=preview_link&utm_source=dashboard&utm_content=kova-treasury&preview=f6b8902daa73f50e88d795123a0827f5&workflow=preview
 - Live Webflow Staging (`*.webflow.io`): https://kova-treasury.webflow.io/
 - Live Interactive Companion App (GitHub Pages): https://rahm2668-cpu.github.io/kova-webflow-kit/
 - GitHub Repository (Modular JS Kit): https://github.com/rahm2668-cpu/kova-webflow-kit

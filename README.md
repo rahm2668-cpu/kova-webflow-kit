@@ -2,6 +2,7 @@
 
 - **Live Demo (GitHub Pages):** https://rahm2668-cpu.github.io/kova-webflow-kit/
 - **Live Webflow Staging (`*.webflow.io`):** https://kova-treasury.webflow.io/
+- **Webflow Read-Only Link:** https://preview.webflow.com/preview/kova-treasury?utm_medium=preview_link&utm_source=dashboard&utm_content=kova-treasury&preview=f6b8902daa73f50e88d795123a0827f5&workflow=preview
 - **Hosted Drop-in JS Kit:** https://rahm2668-cpu.github.io/kova-webflow-kit/kit/kova-kit.iife.js
 - **GitHub Repository:** https://github.com/rahm2668-cpu/kova-webflow-kit
 
